@@ -1,6 +1,6 @@
 Because of declarativeness, there are things that cannot be solved with one-time events/intents/actions.
 
-A simple example:
+Simple example:
 There is an input field, we do validation for it.
 
 1. With imperative UI, for each update of UI state, if there was an error, we would set an error in the input field. Then in doOnTextChanged we would remove it until the next check.
