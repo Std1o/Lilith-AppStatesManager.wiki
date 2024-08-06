@@ -1,1 +1,1 @@
-![operation_state](https://github.com/user-attachments/assets/86396415-b483-469a-833e-86420388eddc)
+![operation_state](https://github.com/user-attachments/assets/105f7288-8802-4e84-b2dc-5dabf0629816)
