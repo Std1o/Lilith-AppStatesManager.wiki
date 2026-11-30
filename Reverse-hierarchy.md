@@ -4,4 +4,4 @@ Subtype polymorphism: program elements (typically subroutines or functions), wri
 
 Example:
 
-![states_hierarchy](https://github.com/Std1o/GodOfAppStates/assets/37378410/d006c466-6b02-4c8b-a1be-f6f13f5c9cac)
+<img width="731" height="391" alt="reverse_hierarchy drawio" src="https://github.com/user-attachments/assets/0c69009a-73ae-4ea2-ab13-b0a8b778b6df" />
