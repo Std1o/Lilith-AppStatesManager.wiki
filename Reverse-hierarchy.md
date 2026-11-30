@@ -4,4 +4,4 @@ Subtype polymorphism: program elements (typically subroutines or functions), wri
 
 Example:
 
-<img width="731" height="391" alt="reverse_hierarchy drawio" src="https://github.com/user-attachments/assets/0c69009a-73ae-4ea2-ab13-b0a8b778b6df" />
+<img width="731" height="391" alt="reverse_hierarchy drawio" src="https://github.com/user-attachments/assets/789f7b33-27d6-497c-b45e-72f98dd87653" />
