@@ -1,1 +1,1 @@
-Welcome to the GodOfAppStates wiki!
+Welcome to the Lilith-AppStatesManager wiki!
